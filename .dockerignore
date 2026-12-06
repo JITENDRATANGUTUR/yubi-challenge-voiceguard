@@ -1,0 +1,5 @@
+.git
+reports
+.pytest_cache
+.hypothesis
+**/__pycache__

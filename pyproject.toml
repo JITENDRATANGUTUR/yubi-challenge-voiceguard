@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Streaming runtime verification of AI voice agents against safety and compliance policies"
+requires-python = ">=3.10"
+dependencies = []          # runtime is standard library only
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3", "hypothesis==6.112.2"]
+
+[project.scripts]
+voiceguard = "voiceguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
