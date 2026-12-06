@@ -2,8 +2,8 @@
 
 **Candidate Name:** Sai Jitendra T
 **Institution & Roll Identifier:** Vellore Institute of Technology, Vellore | 23BCT0038
-**GitHub Repository Link:** https://github.com/<your-username>/yubi-challenge-voiceguard
-**Target Commit Hash:** <commit-sha>
+**GitHub Repository Link:** https://github.com/JITENDRATANGUTUR/yubi-challenge-voiceguard
+**Target Commit Hash:** 81810b256dd2cf647526e2365c00e306ac0aa394
 
 ## 1. Problem Definition
 
